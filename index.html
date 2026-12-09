@@ -157,9 +157,11 @@
       <div class="spec-card"><span>一次验收通过率</span><b>92.8</b><em>77 / 83 项</em></div>
     </div>
 
-    <figure class="plate plate--wide" data-plate="pipeline" data-rv>
-      <figcaption><span class="micro">Fig. 01</span> 数据交付管线 · 采集 → 清洗 → 标注 → 质检 → 评测 → 交付</figcaption>
-    </figure>
+    <div class="cap-strip__head" data-rv>
+      <span class="micro">Capability · 九类数据能力</span>
+      <a href="#capability" class="link-u">查看能力矩阵 <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="cap-strip" id="capStrip" data-rv></div>
   </div>
 </section>
 
@@ -178,6 +180,22 @@
     </div>
   </div>
 </div>
+
+<!-- ============ CAPABILITY ============ -->
+<section class="section section--tint" id="capability">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__l" data-rv>
+        <span class="micro">Capability · 能力矩阵</span>
+        <h2 class="sec-title">九类数据能力，<br>一套交付标准。</h2>
+      </div>
+      <div class="sec-head__r" data-rv data-d="1">
+        每类能力都对应可承接的产能、质检配置与最短起量周期。未承接的业务我们不在此列出。
+      </div>
+    </div>
+    <div class="cap-grid" id="capGrid"></div>
+  </div>
+</section>
 
 <!-- ============ NUMBERS ============ -->
 <section class="section" id="numbers">
@@ -206,22 +224,6 @@
   </div>
 </section>
 
-<!-- ============ CAPABILITY ============ -->
-<section class="section section--tint" id="capability">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Capability · 能力矩阵</span>
-        <h2 class="sec-title">九类数据能力，<br>一套交付标准。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        每类能力都对应可承接的产能、质检配置与最短起量周期。未承接的业务我们不在此列出。
-      </div>
-    </div>
-    <div class="idx" id="idx"></div>
-  </div>
-</section>
-
 <!-- ============ QUALITY ============ -->
 <section class="section" id="quality">
   <div class="shell">
@@ -233,7 +235,13 @@
       <div class="sec-head__r" data-rv data-d="1">
         作业员自检、质检一检、二检、验收抽检四层并行；双标交叉验证采用 Kappa 系数判定一致性，不达标整批返工。
       </div>
+
+
     </div>
+
+        <figure class="plate plate--wide" data-plate="pipeline" data-rv>
+      <figcaption><span class="micro">Fig. 01</span> 数据交付管线 · 采集 → 清洗 → 标注 → 质检 → 评测 → 交付</figcaption>
+    </figure>
 
     <div class="steps" data-rv>
       <div class="step"><div class="step__n">01 / 试标</div><b>30–50 条试标集</b><p>单条准确率 ≥ 95%，人员间一致性 ≥ 90%；未达标优化培训后重测。</p></div>
@@ -581,7 +589,7 @@
 <section class="section contact" id="contact">
   <div class="shell">
     <div class="micro" style="margin-bottom:26px" data-rv>Contact · 联系合作</div>
-    <h2 class="contact__h" data-rv>开始一个<br>可验收的项目<em>。</em></h2>
+    <h2 class="contact__h" data-rv>开始一个<br>可验收的项目<span class="dot dot--h2"></span></h2>
 
     <div class="mail">
       <a class="mail__addr" href="mailto:1132400906@qq.com">1132400906@qq.com</a>
