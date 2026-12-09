@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://lah308308-bit.github.io/xiaomeng-tech/sitemap.xml
