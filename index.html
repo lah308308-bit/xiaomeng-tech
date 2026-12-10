@@ -1,696 +1,108 @@
-<!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>天津晓梦科技有限公司 — AI 数据服务商 · 采集 / 标注 / 评测</title>
-<meta name="description" content="天津晓梦科技有限公司是面向大模型、多模态与具身智能的数据服务商。提供数据采集、标注、评测与内容生产的全链路交付；可投入产能 696 人、55 名质检、10 名项目管理，近 24 个月交付 83 个项目，一次验收通过率 92.8%。">
-<meta name="keywords" content="数据标注,数据评测,数据采集,大模型评测,具身智能数据,多模态标注,天津晓梦科技,AI数据服务商,供应商">
-<meta name="author" content="天津晓梦科技有限公司">
-<meta name="theme-color" content="#f4f2ec">
-<meta property="og:type" content="website">
-<meta property="og:title" content="天津晓梦科技有限公司 — 数据交付，按工程验收。">
-<meta property="og:description" content="面向大模型、多模态与具身智能的数据服务商。83 个项目、696 人可投入产能、一次验收通过率 92.8%。">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:url" content="https://lah308308-bit.github.io/xiaomeng-tech/">
-<meta property="og:site_name" content="天津晓梦科技有限公司">
-<meta property="og:image" content="https://lah308308-bit.github.io/xiaomeng-tech/assets/img/og-cover.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://lah308308-bit.github.io/xiaomeng-tech/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314130f'/%3E%3Cpath d='M16 7 24 11.5v9L16 25l-8-4.5v-9z' fill='none' stroke='%23f4f2ec' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23bf4327'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/main.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "天津晓梦科技有限公司",
-  "alternateName": "Tianjin Xiaomeng Technology Co., Ltd.",
-  "foundingDate": "2020-10-19",
-  "description": "面向大模型、多模态与具身智能的数据服务商，提供数据采集、标注、评测与内容生产的全链路交付。",
-  "email": "1132400906@qq.com",
-  "telephone": "+86-138-2062-5281",
-  "address": { "@type": "PostalAddress", "streetAddress": "南开区红旗路 218 号万兆慧谷大厦", "addressLocality": "天津市", "addressCountry": "CN" },
-  "numberOfEmployees": { "@type": "QuantitativeValue", "value": 696 },
-  "knowsAbout": ["数据标注", "数据评测", "数据采集", "大模型 SFT / RLHF", "具身智能数据", "3D 点云标注", "语音 ASR / AST / TTS", "多语种与方言"]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111213">
+  <title>晓梦科技｜AI 数据采集、标注与评测</title>
+  <meta name="description" content="天津晓梦科技有限公司为大模型、多模态与具身智能团队采集、标注和评测数据。体验数据工作台，查阅 83 条项目记录与具体的验收口径。">
+  <link rel="canonical" href="https://lah308308-bit.github.io/xiaomeng-tech/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="晓梦科技｜让 AI 读懂真实世界">
+  <meta property="og:description" content="面向大模型、多模态与具身智能的数据服务。体验标注样例，查阅实际交付记录。">
+  <meta property="og:url" content="https://lah308308-bit.github.io/xiaomeng-tech/">
+  <meta property="og:image" content="https://lah308308-bit.github.io/xiaomeng-tech/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/brand.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/img/robot-hand.webp">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261210">
+  <link rel="stylesheet" href="assets/css/lab.css">
+  <link rel="stylesheet" href="assets/css/cases.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"天津晓梦科技有限公司","alternateName":"晓梦科技","url":"https://lah308308-bit.github.io/xiaomeng-tech/","foundingDate":"2020-10-19","email":"1132400906@qq.com","telephone":"+86-138-2062-5281","address":{"@type":"PostalAddress","streetAddress":"南开区红旗路 218 号万兆慧谷大厦","addressLocality":"天津市","addressCountry":"CN"}}</script>
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/cases.js"></script>
+  <script defer src="assets/js/lab.js"></script>
+  <script defer src="assets/js/app.js?v=20261210"></script>
 </head>
-<body>
-
-<div class="prog" id="prog" aria-hidden="true"></div>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></symbol>
-  <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
-  <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 0 0-5.9-.7A2.5 2.5 0 0 0 4 6.9a3 3 0 0 0-1 5.2A3 3 0 0 0 5 17a2.5 2.5 0 0 0 4.4 1.5A3 3 0 0 0 12 21"/><path d="M12 5a3 3 0 0 1 5.9-.7A2.5 2.5 0 0 1 20 6.9a3 3 0 0 1 1 5.2A3 3 0 0 1 19 17a2.5 2.5 0 0 1-4.4 1.5A3 3 0 0 1 12 21"/><path d="M12 5v16"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 4v4M9 14h.01M15 14h.01M9 18h6M2 13v3M22 13v3"/></symbol>
-  <symbol id="i-cube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18"/></symbol>
-  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12h11L21 7H6"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4z"/><path d="M20 4h-4a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h4z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-arrow-d" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
-  <symbol id="i-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
-</svg>
-
-<!-- ============ NAV ============ -->
-<div class="nav" id="nav">
-  <div class="nav__bar">
-    <a href="#top" class="brand" aria-label="天津晓梦科技 首页">
-      <span class="brand__mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32"><path d="M16 5.4 25 10.4v11.2L16 26.6 7 21.6V10.4z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><circle cx="16" cy="16" r="2.9" fill="var(--red)"/></svg>
-      </span>
-      <span class="brand__txt">
-        <span class="brand__cn">晓梦科技</span>
-        <span class="brand__en">XIAOMENG</span>
-      </span>
-    </a>
-    <nav class="nav__links" aria-label="主导航">
-      <a class="nav__link" href="#capability">能力</a>
-      <a class="nav__link" href="#quality">质量</a>
-      <a class="nav__link" href="#embodied">具身智能</a>
-      <a class="nav__link" href="#language">语种</a>
-      <a class="nav__link" href="#cases">项目记录</a>
-      <a class="nav__link" href="#about">关于</a>
-    </nav>
-    <div class="nav__tools">
-      <button class="nav__btn" id="themeBtn" aria-label="切换深浅色">
-        <svg><use href="#i-moon"/></svg>
-      </button>
-      <button class="nav__btn nav__menu" id="menuBtn" aria-label="打开目录" aria-expanded="false">
-        <svg><use href="#i-menu"/></svg>
-      </button>
-      <a href="#contact" class="nav__cta">商务咨询</a>
-    </div>
+<body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="wordmark" href="#top" aria-label="晓梦科技首页"><img src="assets/img/brand.svg" width="42" height="42" alt=""><span><b>晓梦科技</b><small>XIAOMENG TECH</small></span></a>
+    <nav id="nav-links" class="mast-nav" aria-label="主导航"><a href="#lab">数据工作台</a><a href="#cases">项目案例</a><a href="guide.html">服务手册</a><a href="#about">关于晓梦</a></nav>
+    <div class="mast-end"><a class="head-cta" href="#contact">商务合作</a><button class="nav-switch" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="nav-links"><i></i><i></i></button></div>
   </div>
-</div>
-
-<!-- ============ MENU ============ -->
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="站点目录">
-  <div class="menu__top">
-    <span class="micro">Index · 目录</span>
-    <button class="nav__btn" id="menuClose" aria-label="关闭目录"><svg><use href="#i-close"/></svg></button>
-  </div>
-  <div class="menu__grid">
-    <a class="menu__i" href="#numbers"><small>01</small> 核心数据</a>
-    <a class="menu__i" href="#capability"><small>02</small> 能力矩阵</a>
-    <a class="menu__i" href="#quality"><small>03</small> 交付标准</a>
-    <a class="menu__i" href="#embodied"><small>04</small> 具身智能</a>
-    <a class="menu__i" href="#language"><small>05</small> 语种覆盖</a>
-    <a class="menu__i" href="#cases"><small>06</small> 项目记录</a>
-    <a class="menu__i" href="#bases"><small>07</small> 交付基地</a>
-    <a class="menu__i" href="#about"><small>08</small> 公司资质</a>
-    <a class="menu__i" href="#faq"><small>09</small> 常见问题</a>
-    <a class="menu__i" href="#contact"><small>10</small> 联系合作</a>
-  </div>
-  <div class="menu__foot">
-    <span>天津晓梦科技有限公司 · AI 数据服务商</span>
-    <span>商务对接 侯梦娅 · 138 2062 5281</span>
-  </div>
-</div>
-
-<main id="top">
-
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="hero__glow" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="hero__grid">
-      <div>
-        <div class="hero__eyebrow">
-          <span class="micro">天津晓梦科技有限公司 · AI 数据服务商</span>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow on-dark"><span class="rule"></span> AI 数据服务</p>
+        <h1 id="hero-title">让 <span lang="en">AI</span> 读懂<br>真实世界<span class="hero-period">。</span></h1>
+        <p class="hero-dek">从一句方言到一个抓取动作，我们为大模型、多模态与具身智能团队采集、标注和评测训练数据。</p>
+        <div class="hero-actions"><a class="action prime" href="#lab"><span class="viewfinder" aria-hidden="true"></span>体验数据工作台</a><a class="action ghost" href="#cases">查看项目案例</a></div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-frame" data-annotated="true">
+          <img class="hero-image" src="assets/img/robot-hand.webp" width="1536" height="1024" fetchpriority="high" alt="机械手的两根指尖夹住一枚琥珀色立方体，展示手与物体的接触关系">
+          <div class="annotation" aria-hidden="true"><div class="bbox"><i></i><i></i><i></i><i></i><span>立方体</span></div></div>
         </div>
-        <h1>
-          数据交付，<br>
-          按工程验收<span class="dot"></span>
-        </h1>
-      </div>
-      <div class="hero__side">
-        <p>
-          面向大模型、多模态与具身智能的数据服务商。<br>
-          提供数据采集、标注、评测与内容生产的全链路交付 —— 以可核验的验收指标结算，而不是以"做完了"结算。
-        </p>
-        <div class="hero__acts">
-          <a href="#cases" class="btn">查看项目记录</a>
-          <a href="#contact" class="link-u">获取能力清单 <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
+        <figcaption><span class="figure-label"><i aria-hidden="true"></i>手物交互<span class="caption-sep">/</span>场景示意</span><button id="annotation-switch" aria-pressed="true" type="button"><span class="layer-icon" aria-hidden="true">▧</span>标注图层<span class="toggle-track" aria-hidden="true"></span></button></figcaption>
+      </figure>
     </div>
-
-    <div class="specs" data-rv>
-      <div class="spec-card"><span>成立时间</span><b>2020</b><em>年 10 月 · 天津</em></div>
-      <div class="spec-card"><span>可投入产能</span><b>696</b><em>全职 11 · 兼职 548 · 众包 137</em></div>
-      <div class="spec-card"><span>近 24 个月项目</span><b>83</b><em>在执 9 个 · 6 家委托方</em></div>
-      <div class="spec-card"><span>一次验收通过率</span><b>92.8</b><em>77 / 83 项</em></div>
-    </div>
-
-    <div class="cap-strip__head" data-rv>
-      <span class="micro">Capability · 九类数据能力</span>
-      <a href="#capability" class="link-u">查看能力矩阵 <svg><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="cap-strip" id="capStrip" data-rv></div>
+  </section>
+  <div class="proof" id="numbers">
+    <dl class="wrap proof-grid">
+      <div><dt>收录项目</dt><dd>83<small>项</small></dd></div>
+      <div><dt>切题检测项目标注量</dt><dd>17<small>万框</small></dd></div>
+      <div><dt>语言与方言资源</dt><dd>60<small>项</small></dd></div>
+      <div><dt>交付基地</dt><dd>3<small>地</small></dd></div>
+    </dl>
   </div>
-</section>
-
-<!-- ============ CLIENTS ============ -->
-<div class="clients">
-  <div class="shell clients__in">
-    <div class="clients__label"><span class="micro">委托方</span></div>
-    <div class="clients__track-wrap">
-      <div class="clients__track" id="clientTrack">
-        <span class="clients__item">字节跳动</span><span class="clients__item">阿里巴巴 · 夸克</span>
-        <span class="clients__item">知乎</span><span class="clients__item">作业帮</span>
-        <span class="clients__item">集识光年</span><span class="clients__item">整数智能</span>
-        <span class="clients__item">至知</span><span class="clients__item">智齿</span>
-        <span class="clients__item">千易科技</span>
+  <section id="lab" class="section lab-section">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span><span lang="en">DATA LAB</span></p><h2>数据工作台</h2></div><p>切换任务，亲手查看一帧动作、一张图像和一段回答是怎样被标注、评测的。</p></div>
+      <div id="sample-lab"><noscript>你可以在<a href="guide.html#capability">服务手册</a>查看数据类型、作业方法与交付内容。开启 JavaScript 即可操作教学样例。</noscript></div>
+    </div>
+  </section>
+  <section id="cases" class="section records-section">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span><span lang="en">PROJECT ARCHIVE</span></p><h2>项目交付实录</h2></div><p>从项目规模到返修轮次，打开一条记录，查看这批数据具体如何验收。</p></div>
+      <div id="case-explorer"><noscript>案例库含 83 条记录。作业帮切题检测项目经一轮返修，全检 170,000 个标注框，通过 169,524 个。开启 JavaScript 可筛选全部记录。</noscript></div>
+    </div>
+  </section>
+  <section id="about" class="section about-section">
+    <div class="wrap about-inner">
+      <div class="about-intro"><p class="eyebrow on-dark"><span class="rule"></span><span lang="en">ABOUT XIAOMENG</span></p><h2>三地协作，<br>一套验收标准。</h2><p>晓梦科技 2020 年成立于天津。天津、青岛、银川的团队按同一套规范作业，从第一批试标开始，把验收口径写进交付流程。</p><a href="guide.html#about" class="textlink">了解公司与交付基地</a></div>
+      <div class="process">
+        <h3>一个项目如何交付</h3>
+        <ol><li><span class="step-marker" aria-hidden="true"></span><div><h4>先做一批试标</h4><p>用 30–50 条样本对齐任务边界、字段和争议样例。</p></div></li>
+        <li><span class="step-marker" aria-hidden="true"></span><div><h4>生产中逐层复核</h4><p>作业员自检，质检团队完成一检、二检，对分歧统一口径。</p></div></li>
+        <li><span class="step-marker" aria-hidden="true"></span><div><h4>带着验收记录交付</h4><p>明确抽检比例、样本量、测量时点和返修情况。</p></div></li></ol>
+        <a class="textlink" href="guide.html#quality">查看完整质检流程</a>
       </div>
     </div>
-  </div>
-</div>
-
-<!-- ============ CAPABILITY ============ -->
-<section class="section section--tint" id="capability">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Capability · 能力矩阵</span>
-        <h2 class="sec-title">九类数据能力，<br>一套交付标准。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        每类能力都对应可承接的产能、质检配置与最短起量周期。未承接的业务我们不在此列出。
-      </div>
+  </section>
+  <section id="contact" class="section contact-section">
+    <div class="wrap contact-inner">
+      <div><p class="eyebrow"><span class="rule"></span><span lang="en">CONTACT</span></p><h2>聊聊你的数据需求。</h2><p>从数据类型、规模和交付时间开始。</p><a href="mailto:1132400906@qq.com?subject=AI%20数据项目咨询" class="action dark-action" id="brief-open" aria-haspopup="dialog">整理项目需求</a></div>
+      <div class="contact-list"><div><span>商务对接 · 侯梦娅</span><a href="tel:+8613820625281">138 2062 5281</a></div><div><span>项目邮箱</span><a href="mailto:1132400906@qq.com">1132400906@qq.com</a></div><div><span>备用联系 · 杨文艳</span><a href="tel:+8618526654217">185 2665 4217</a></div></div>
     </div>
-    <div class="cap-grid" id="capGrid"></div>
-  </div>
-</section>
-
-<!-- ============ NUMBERS ============ -->
-<section class="section" id="numbers">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Scale · 核心数据</span>
-        <h2 class="sec-title">规模与质量，<br>均可核验。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        以下数字取自项目档案：近 24 个月 83 个已交付或履约中项目，覆盖文本、音频、视觉、代码、CAD 与 3D 点云六类标的。
-      </div>
-    </div>
-    <div class="nums" data-rv>
-      <div class="num"><b data-count="83">0</b><span>已交付与在执项目</span></div>
-      <div class="num"><b data-count="64.3" data-dec="1" data-suffix="万">0</b><span>文本与多模态数据 · 条</span></div>
-      <div class="num"><b data-count="17" data-suffix="万">0</b><span>视觉标注框</span></div>
-      <div class="num"><b data-count="60" data-suffix="种">0</b><span>语言与方言覆盖</span></div>
-    </div>
-    <div class="nums" style="border-top:0" data-rv data-d="1">
-      <div class="num"><b data-count="55">0</b><span>专职质检人员</span></div>
-      <div class="num"><b data-count="10">0</b><span>项目管理人员</span></div>
-      <div class="num"><b data-count="3">0</b><span>交付基地</span></div>
-      <div class="num"><b data-count="92.8" data-dec="1" data-suffix="%">0</b><span>一次验收通过率</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ QUALITY ============ -->
-<section class="section" id="quality">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Quality · 交付标准</span>
-        <h2 class="sec-title">质检不是一道关，<br>是四层结构。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        作业员自检、质检一检、二检、验收抽检四层并行；双标交叉验证采用 Kappa 系数判定一致性，不达标整批返工。
-      </div>
-
-
-    </div>
-
-        <figure class="plate plate--wide" data-plate="pipeline" data-rv>
-      <figcaption><span class="micro">Fig. 01</span> 数据交付管线 · 采集 → 清洗 → 标注 → 质检 → 评测 → 交付</figcaption>
-    </figure>
-
-    <div class="steps" data-rv>
-      <div class="step"><div class="step__n">01 / 试标</div><b>30–50 条试标集</b><p>单条准确率 ≥ 95%，人员间一致性 ≥ 90%；未达标优化培训后重测。</p></div>
-      <div class="step"><div class="step__n">02 / 培训</div><b>3 天培训 + 考核</b><p>7 天试岗期内完成培训与考核，多项目经理评定打分后上岗。</p></div>
-      <div class="step"><div class="step__n">03 / 生产</div><b>自检 + 一检 + 二检</b><p>作业员自检 100%，质检一检、二检均 100%，争议提交质检组长复核。</p></div>
-      <div class="step"><div class="step__n">04 / 验收</div><b>抽检 50% · 双标 10%</b><p>内部验收抽检 50%；高精度项目双标比例提升至 20%，Kappa ≥ 0.8。</p></div>
-      <div class="step"><div class="step__n">05 / 交付</div><b>自检清单逐项核对</b><p>数据完整性、格式合规、字段准确全部通过后提交，附交付说明。</p></div>
-    </div>
-
-    <div class="qgrid" data-rv data-d="1">
-      <div class="q"><b>100<i>%</i></b><span>作业员自检</span></div>
-      <div class="q"><b>100<i>%</i></b><span>质检一检 / 二检</span></div>
-      <div class="q"><b>50<i>%</i></b><span>内部验收抽检</span></div>
-      <div class="q"><b>10<i>%</i></b><span>双标比例 · 高精度 20%</span></div>
-      <div class="q"><b>0.80</b><span>Kappa 一致性合格线（≥ 0.80）</span></div>
-      <div class="q"><b>10<i>%</i></b><span>口径变更回溯阈值</span></div>
-    </div>
-
-    <div class="qnotes" data-rv data-d="2">
-      <div class="qnote"><span class="micro">变更</span><p>标注口径变更时，存量数据按新口径回溯抽检：不符占比 &lt; 10% 定向返工，≥ 10% 全量返工。</p></div>
-      <div class="qnote"><span class="micro">预警</span><p>当日产能达成率 &lt; 70% 或累计进度偏差 &gt; 20%，项目管理层第一时间同步，4 小时内出具补救方案。</p></div>
-      <div class="qnote"><span class="micro">响应</span><p>口径答疑由项目管理负责，响应时效 1 小时内；我方原因导致的返工不另行计费。</p></div>
-      <div class="qnote"><span class="micro">分包</span><p>不存在外包或外协，全部数据由自有团队与签约兼职在受控环境内作业。</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EMBODIED ============ -->
-<section class="section section--tint" id="embodied">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Embodied · 具身智能</span>
-        <h2 class="sec-title">第一视角采集，<br>与动作级标注。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        头戴相机采集工人第一人称工业视频，记录产线装配、质检、物料操作全流程，聚焦手物交互与工序动作，用于模仿学习与工序时序分割。
-      </div>
-    </div>
-
-    <figure class="plate plate--wide" data-plate="hand" data-rv>
-      <figcaption><span class="micro">Fig. 02</span> 手部 21 关键点标注 · 第一视角 + 腕部双视角同帧对齐</figcaption>
-    </figure>
-
-    <div class="emb" style="margin-top:clamp(28px,3.4vw,44px)">
-      <div class="scene" data-rv>
-        <div class="scene__head">
-          <span class="micro">Scene coverage · 场景资源</span>
-          <span class="scene__unit">169 SCENES</span>
-        </div>
-        <div class="scene__body">
-          <div class="scene__grid" id="sceneGrid" aria-hidden="true"></div>
-          <div class="scene__side">
-            <div class="scene__big"><b data-count="169">0</b><span>个可落地场景<br>一月内全部到位</span></div>
-            <div class="scene__legend">
-              <div class="scene__li" data-g="a"><i></i>服务类 <b>59</b></div>
-              <div class="scene__li" data-g="b"><i></i>零售门店 <b>50</b></div>
-              <div class="scene__li" data-g="c"><i></i>家庭室内 <b>36</b></div>
-              <div class="scene__li" data-g="d"><i></i>工业厂区 <b>18</b></div>
-              <div class="scene__li" data-g="e"><i></i>物流仓配 <b>6</b></div>
-            </div>
-          </div>
-        </div>
-        <div class="scene__foot">首周可落地 50 个场景 · 66 条工序全部支持三种采集形态</div>
-      </div>
-
-      <div data-rv data-d="1">
-        <div class="tabs" role="tablist" aria-label="采集形态">
-          <button class="tab is-on" data-tab="ego" role="tab" aria-selected="true">头显 · 第一视角</button>
-          <button class="tab" data-tab="umi" role="tab" aria-selected="false">夹爪 · UMI</button>
-          <button class="tab" data-tab="exo" role="tab" aria-selected="false">外骨骼 · 双手</button>
-        </div>
-
-        <div class="panel is-on" data-panel="ego">
-          <p class="lede" style="margin-bottom:20px">
-            头戴相机记录操作者视角，同步手机录制腕部画面，输出头部与腕部双视角、手部与全身位姿、语义标注与深度信息。
-          </p>
-          <dl class="spec">
-            <div class="spec__row"><dt>形态</dt><dd>Ego 第一视角，双视角同帧对齐</dd><em>34 场景</em></div>
-            <div class="spec__row"><dt>输出</dt><dd>位姿 · 深度 · 语义 · 轨迹</dd><em>4 类</em></div>
-            <div class="spec__row"><dt>适配</dt><dd>门店、家庭、厂区，场景切换自由</dd><em>3 类现场</em></div>
-          </dl>
-        </div>
-
-        <div class="panel" data-panel="umi">
-          <p class="lede" style="margin-bottom:20px">
-            手持夹爪采集手部操作与动作轨迹，便于对齐操作步骤，设备成本更低，适合多工位并行铺量。
-          </p>
-          <dl class="spec">
-            <div class="spec__row"><dt>形态</dt><dd>UMI 手持夹爪，Ego + 手部组合</dd><em>低成本</em></div>
-            <div class="spec__row"><dt>优势</dt><dd>步骤级对齐，多门店多工位并行</dd><em>并行</em></div>
-            <div class="spec__row"><dt>工序</dt><dd>拣货打包、电子组装、缝纫制鞋</dd><em>33 物流</em></div>
-          </dl>
-        </div>
-
-        <div class="panel" data-panel="exo">
-          <p class="lede" style="margin-bottom:20px">
-            穿戴外骨骼记录双手配合与力控动作，适合双手协同完成的高精度任务，补充纯视觉方案缺失的物理信息。
-          </p>
-          <dl class="spec">
-            <div class="spec__row"><dt>形态</dt><dd>外骨骼穿戴，双手协同与力控</dd><em>高精度</em></div>
-            <div class="spec__row"><dt>适配</dt><dd>电子组装、精密装配等高精度工序</dd><em>18 厂区</em></div>
-            <div class="spec__row"><dt>组合</dt><dd>三种形态按精度、成本与场地选型</dd><em>66 工序</em></div>
-          </dl>
-        </div>
-
-        <div class="emb__stats">
-          <div class="emb__stat"><b data-count="66">0</b><span>已拆分标准工序</span></div>
-          <div class="emb__stat"><b data-count="35">0</b><span>覆盖工种</span></div>
-          <div class="emb__stat"><b data-count="2" data-suffix="万">0</b><span>工厂场景采集 · 小时</span></div>
-          <div class="emb__stat"><b data-count="2675">0</b><span>手部关键点标注 · 帧</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ LANGUAGE ============ -->
-<section class="section" id="language">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Language · 语种覆盖</span>
-        <h2 class="sec-title">25 种方言，<br>35 种语言。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        方言按片区配置本地母语标注员，小语种按语种两人一组；按目标市场组队，最短起量周期 1 个工作日。
-      </div>
-    </div>
-
-    <div class="langs">
-      <aside class="langs__side" data-rv>
-        <span class="micro">Resources · 资源池</span>
-        <div class="langs__big">
-          <div class="langs__b"><b data-count="25">0</b><span>种方言 · 每语种 15–20 人</span></div>
-          <div class="langs__b"><b data-count="35">0</b><span>种语言 · 每语种 2–5 人</span></div>
-          <div class="langs__b"><b data-count="548">0</b><span>兼职可排产人力</span></div>
-        </div>
-        <div class="search">
-          <svg><use href="#i-search"/></svg>
-          <input type="search" id="langSearch" placeholder="搜索语种或方言，如 粤语、泰语" aria-label="搜索语种">
-        </div>
-      </aside>
-
-      <div data-rv data-d="1">
-        <div class="langblock">
-          <div class="langblock__h"><b>汉语方言</b><span>25 种 · 每语种 15–20 人</span></div>
-          <div class="lang-words">
-            <span class="lang-word">中原官话</span><span class="lang-word">冀鲁官话</span><span class="lang-word">江淮官话</span>
-            <span class="lang-word">兰银官话</span><span class="lang-word">西南官话</span><span class="lang-word">晋语</span>
-            <span class="lang-word">吴语</span><span class="lang-word">湘语</span><span class="lang-word">赣语</span>
-            <span class="lang-word">客家话</span><span class="lang-word">闽南语</span><span class="lang-word">潮汕话</span>
-            <span class="lang-word">福州话</span><span class="lang-word">粤语</span><span class="lang-word">上海话</span>
-            <span class="lang-word">四川话</span><span class="lang-word">陕西话</span><span class="lang-word">山东话</span>
-            <span class="lang-word">天津话</span><span class="lang-word">东北话</span><span class="lang-word">北京话</span>
-            <span class="lang-word">广西话</span><span class="lang-word">漳州话</span><span class="lang-word">蒙语</span>
-            <span class="lang-word">维语</span>
-          </div>
-        </div>
-
-        <div class="langblock">
-          <div class="langblock__h"><b>常用小语种</b><span>每语种 4–5 人</span></div>
-          <div class="lang-words">
-            <span class="lang-word">英语</span><span class="lang-word">日语</span><span class="lang-word">韩语</span>
-            <span class="lang-word">法语</span><span class="lang-word">德语</span><span class="lang-word">俄语</span>
-            <span class="lang-word">西班牙语</span><span class="lang-word">葡萄牙语</span><span class="lang-word">意大利语</span>
-            <span class="lang-word">阿拉伯语</span><span class="lang-word">泰语</span><span class="lang-word">越南语</span>
-            <span class="lang-word">印尼语</span><span class="lang-word">马来语</span><span class="lang-word">土耳其语</span>
-            <span class="lang-word">巴葡</span><span class="lang-word">墨西哥西语</span>
-          </div>
-        </div>
-
-        <div class="langblock">
-          <div class="langblock__h"><b>稀缺语种</b><span>按项目定向配置</span></div>
-          <div class="lang-words">
-            <span class="lang-word">希伯来语</span><span class="lang-word">斯洛伐克语</span><span class="lang-word">波斯尼亚语</span>
-            <span class="lang-word">克罗地亚语</span><span class="lang-word">斯瓦西里语</span><span class="lang-word">索马里语</span>
-            <span class="lang-word">匈牙利语</span><span class="lang-word">保加利亚语</span><span class="lang-word">哈萨克语</span>
-            <span class="lang-word">缅甸语</span><span class="lang-word">高棉语</span><span class="lang-word">捷克语</span>
-            <span class="lang-word">希腊语</span><span class="lang-word">乌兹别克语</span><span class="lang-word">孟加拉语</span>
-            <span class="lang-word">乌尔都语</span><span class="lang-word">印地语</span><span class="lang-word">波斯语</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CASES ============ -->
-<section class="section section--tint" id="cases">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Records · 项目记录</span>
-        <h2 class="sec-title">83 个项目，<br>逐条可查。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        按标的类型完整列出近 24 个月的项目记录，含小额、短周期与需要返修的项目。点击任意一行查看该项目的作业平台、抽检比例与验收口径。
-      </div>
-    </div>
-
-    <div class="filters" id="filters" data-rv>
-      <button class="filter is-on" data-f="all">全部 <span>83</span></button>
-      <button class="filter" data-f="llm">大模型 <span>19</span></button>
-      <button class="filter" data-f="lang">语言 <span>23</span></button>
-      <button class="filter" data-f="audio">音频 <span>11</span></button>
-      <button class="filter" data-f="vision">视觉 <span>11</span></button>
-      <button class="filter" data-f="embodied">具身 <span>2</span></button>
-      <button class="filter" data-f="vert">垂类 <span>17</span></button>
-    </div>
-
-    <div class="table-wrap" data-rv data-d="1">
-      <table class="proj">
-        <thead>
-          <tr>
-            <th>#</th><th>委托方</th><th>项目</th><th>标的</th><th>模态</th>
-            <th class="ta-r">数据量</th><th class="ta-r">验收</th><th>周期</th>
-          </tr>
-        </thead>
-        <tbody id="caseRows"></tbody>
-      </table>
-    </div>
-    <div class="table-foot">
-      <span id="caseCount">显示 83 / 83 项</span>
-      <button class="link-u" id="moreBtn">展开更多 <svg><use href="#i-arrow-d"/></svg></button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ BASES ============ -->
-<section class="section" id="bases">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">Facilities · 交付基地</span>
-        <h2 class="sec-title">三地交付，<br>统一质检口径。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        天津为总部与主要交付基地，青岛、银川承担产能分流；三地共用同一套标注规范、质检层级与验收口径。
-      </div>
-    </div>
-
-    <div class="bases" data-rv>
-      <div class="base">
-        <span class="base__no">01</span>
-        <b>天津</b>
-        <span class="base__n">300<i>人</i></span>
-        <em>总部 · 管理与质检中心</em>
-      </div>
-      <div class="base">
-        <span class="base__no">02</span>
-        <b>青岛</b>
-        <span class="base__n">120<i>人</i></span>
-        <em>华东交付基地</em>
-      </div>
-      <div class="base">
-        <span class="base__no">03</span>
-        <b>银川</b>
-        <span class="base__n">100<i>人</i></span>
-        <em>西北交付基地</em>
-      </div>
-      <div class="base base--note">
-        <span class="base__no">—</span>
-        <b>用工结构</b>
-        <span class="base__n" style="font-size:20px">11 / 548 / 137</span>
-        <em>全职 / 兼职 / 众包 · 质检 55 · PM 10</em>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ABOUT ============ -->
-<section class="section section--tint" id="about">
-  <div class="shell">
-    <div class="about">
-      <div class="about__l" data-rv>
-        <span class="micro">Company · 公司资质</span>
-        <h2 class="sec-title" style="margin:16px 0 30px">一家把数据<br>当工程做的公司。</h2>
-        <div class="about__quote">数据不是越多越好，<br>是越准越能训练。</div>
-        <div class="marks">
-          <span class="mark">纳税信用等级 A</span>
-          <span class="mark">无外包 / 无转包</span>
-          <span class="mark">ISO 27001 办理中</span>
-          <span class="mark">近三年无数据泄露</span>
-        </div>
-      </div>
-      <div class="about__r" data-rv data-d="1">
-        <p>
-          天津晓梦科技有限公司成立于 2020 年 10 月，注册资本 500 万元，注册地为天津市南开区，是一家面向 AI 与大数据领域的数据服务商。主营数据处理、互联网数据服务、人工智能平台与软件开发，许可项目含电竞音视频与数字衍生内容制作。
-        </p>
-        <p>
-          公司以数据真实可靠、尊重科学为原则，在大数据行业精耕细作。近 24 个月向内外部委托方交付 83 个项目，覆盖字节跳动、阿里巴巴、知乎、作业帮等头部企业，并在字节跳动标注赛事中获得冠军。
-        </p>
-        <dl class="about__list">
-          <div class="about__li"><dt>成立时间</dt><dd>2020 年 10 月 19 日</dd><em>5 年+</em></div>
-          <div class="about__li"><dt>注册资本</dt><dd>人民币 500 万元 · 自然人独资</dd><em>实缴</em></div>
-          <div class="about__li"><dt>注册地址</dt><dd>天津市南开区红旗路 218 号万兆慧谷大厦</dd><em>自有</em></div>
-          <div class="about__li"><dt>纳税信用</dt><dd>税务机关评价等级 A</dd><em>A 级</em></div>
-          <div class="about__li"><dt>信息安全</dt><dd>门禁与监控、禁带手机；支持内网 / 离线作业</dd><em>封闭</em></div>
-          <div class="about__li"><dt>人员流失率</dt><dd>近 12 个月一线标注人员流失率</dd><em>约 7%</em></div>
-        </dl>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section class="section" id="faq">
-  <div class="shell">
-    <div class="sec-head">
-      <div class="sec-head__l" data-rv>
-        <span class="micro">FAQ · 合作问题</span>
-        <h2 class="sec-title">合作之前。</h2>
-      </div>
-      <div class="sec-head__r" data-rv data-d="1">
-        关于起量周期、验收口径、并发规模与保密方式，以下是常被问到的几件事。
-      </div>
-    </div>
-    <div class="faq" data-rv>
-      <div class="faq__item">
-        <button class="faq__q">项目最快多久能启动？<span class="faq__sign"></span></button>
-        <div class="faq__a"><div><p>需求沟通 1–2 个工作日，试标 30–50 条并确认口径后进入批量生产。多数文本与视觉类项目最短起量周期为 1 个工作日，具身采集类项目需 10 个工作日完成场景与人员排期。</p></div></div>
-      </div>
-      <div class="faq__item">
-        <button class="faq__q">验收指标怎么定义？会不会只报好数字？<span class="faq__sign"></span></button>
-        <div class="faq__a"><div><p>每个项目的验收指标都写清四件事：分母口径、抽检比例、抽样样本量、测量时点（返修前 / 返修后）。例如作业帮切题检测为 169,524 / 170,000 框，抽检 100%，返修后测量，返修 1 轮；字节电商品类相关性为 1,477.5 / 1,500 条，抽检 20%，返修前测量。项目记录中的 92.8% 指的是"一次验收通过"，需返修后才通过的项目已如实计入未通过。</p></div></div>
-      </div>
-      <div class="faq__item">
-        <button class="faq__q">能承接多大规模的并发项目？<span class="faq__sign"></span></button>
-        <div class="faq__a"><div><p>可投入标注与评测的人员 696 人（全职 11、兼职 548、众包 137），其中质检 55 人、项目管理 10 人，分布在天津、青岛、银川三个交付基地。具身采集类项目支持上人节奏：一周内 40 名真实员工 + 100 名兼职、两周内 100 + 300、一个月 170 + 500。</p></div></div>
-      </div>
-      <div class="faq__item">
-        <button class="faq__q">数据安全与保密怎么处理？<span class="faq__sign"></span></button>
-        <div class="faq__a"><div><p>作业场所物理封闭，配备门禁、监控与手机管控；支持内网 / 离线 / 委托方指定环境作业，单台设备最大并发约 20 人。权限由管理层逐级下发、按最小作业权限配置，全程操作留痕。项目结算后执行全量销毁（服务器、本地、缓存与备份），可出具《数据销毁证明》。在岗人员保密协议签署覆盖率 100%。</p></div></div>
-      </div>
-      <div class="faq__item">
-        <button class="faq__q">合作方式与结算怎么安排？<span class="faq__sign"></span></button>
-        <div class="faq__a"><div><p>支持项目制、年度框架与驻场协作，按量或按人天计价均可，对公结算并开具增值税专用发票。具体档位与排期在需求澄清后给出书面报价与交付计划；因委托方口径变更导致的返工，另行协商工期与费用。</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section class="section contact" id="contact">
-  <div class="shell">
-    <div class="micro" style="margin-bottom:26px" data-rv>Contact · 联系合作</div>
-    <h2 class="contact__h" data-rv>开始一个<br>可验收的项目<span class="dot dot--h2"></span></h2>
-
-    <div class="mail">
-      <a class="mail__addr" href="mailto:1132400906@qq.com">1132400906@qq.com</a>
-      <button class="copy" data-copy="1132400906@qq.com"><svg><use href="#i-copy"/></svg> 复制邮箱</button>
-    </div>
-    <div class="contact__meta">
-      <span>主对接 <b>侯梦娅 · 商务</b></span>
-      <span>电话 <b>138 2062 5281</b></span>
-      <span>备用对接 <b>杨文艳 · 185 2665 4217</b></span>
-      <span>所在地 <b>天津市南开区</b></span>
-    </div>
-
-    <div class="rows">
-      <a class="row" href="tel:13820625281">
-        <span class="row__l"><span class="row__no">01</span><span class="row__t">电话 / 微信</span></span>
-        <span class="row__r">138 2062 5281 <svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <button class="row" data-copy="13820625281">
-        <span class="row__l"><span class="row__no">02</span><span class="row__t">复制手机号</span></span>
-        <span class="row__r">一键复制 <svg><use href="#i-copy"/></svg></span>
-      </button>
-      <a class="row" href="mailto:1132400906@qq.com?subject=%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2%20%C2%B7%20%E6%9D%A5%E8%87%AA%E5%AE%98%E7%BD%91">
-        <span class="row__l"><span class="row__no">03</span><span class="row__t">发一封需求邮件</span></span>
-        <span class="row__r">主题已预填 <svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="row" href="#cases">
-        <span class="row__l"><span class="row__no">04</span><span class="row__t">先看 83 条项目记录</span></span>
-        <span class="row__r">含验收口径 <svg><use href="#i-arrow"/></svg></span>
-      </a>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
-
-<!-- ============ FOOTER ============ -->
-<footer class="foot">
-  <div class="shell">
-    <div class="foot__top">
-      <div class="foot__about">
-        <a href="#top" class="brand">
-          <span class="brand__mark" aria-hidden="true">
-            <svg viewBox="0 0 32 32"><path d="M16 5.4 25 10.4v11.2L16 26.6 7 21.6V10.4z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><circle cx="16" cy="16" r="2.9" fill="#bf4327"/></svg>
-          </span>
-          <span class="brand__txt"><span class="brand__cn">晓梦科技</span><span class="brand__en">XIAOMENG</span></span>
-        </a>
-        <p>天津晓梦科技有限公司 · AI 数据服务商。数据采集、标注、评测与内容生产的全链路交付。</p>
-      </div>
-      <div>
-        <h4>Capability</h4>
-        <div class="foot__links">
-          <a href="#capability">能力矩阵</a>
-          <a href="#quality">交付标准</a>
-          <a href="#embodied">具身智能</a>
-          <a href="#language">语种覆盖</a>
-        </div>
-      </div>
-      <div>
-        <h4>Records</h4>
-        <div class="foot__links">
-          <a href="#cases">项目记录</a>
-          <a href="#numbers">核心数据</a>
-          <a href="#bases">交付基地</a>
-          <a href="#about">公司资质</a>
-        </div>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <div class="foot__links">
-          <a href="tel:13820625281">138 2062 5281</a>
-          <a href="mailto:1132400906@qq.com">1132400906@qq.com</a>
-          <a href="#faq">常见问题</a>
-        </div>
-      </div>
-    </div>
-    <div class="foot__word" aria-hidden="true">XIAOMENG</div>
-    <div class="foot__bottom">
-      <span>© <span id="yr">2026</span> 天津晓梦科技有限公司 · Tianjin Xiaomeng Technology Co., Ltd.</span>
-      <span class="micro">AI data service · Tianjin</span>
-    </div>
-  </div>
-</footer>
-
-<!-- ============ DRAWER ============ -->
-<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle">
-  <div class="drawer__box">
-    <div class="drawer__x">
-      <span class="micro" id="dCat">PROJECT</span>
-      <button id="drawerX" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
-    </div>
-    <h2 id="dTitle"></h2>
-    <div class="drawer__client" id="dClient"></div>
-    <div class="drawer__metrics" id="dMetrics"></div>
-    <div id="dBody"></div>
-  </div>
-</div>
-
-<div class="toasts" id="toasts"></div>
-<button class="top" id="toTop" aria-label="回到顶部"><svg><use href="#i-up"/></svg></button>
-
-<script src="assets/js/data.js" defer></script>
-<script src="assets/js/app.js" defer></script>
-</body>
-</html>
+<footer class="site-foot"><div class="wrap foot-inner"><div class="foot-brand"><img src="assets/img/brand.svg" width="29" height="29" alt="">天津晓梦科技有限公司</div><div><a href="guide.html#faq">合作常见问题</a><a href="#top">回到顶部</a></div></div></footer>
+<dialog class="brief" id="brief-dialog" aria-labelledby="brief-heading">
+  <div class="brief-top"><p class="eyebrow"><span class="rule"></span>项目咨询</p><button class="x-btn" type="button" aria-label="关闭需求窗口" id="brief-close">×</button></div>
+  <h2 id="brief-heading">整理项目需求</h2><p class="brief-note">填写后可复制需求，或用自己的邮箱发送给商务团队。</p>
+  <form id="brief-form">
+    <label>服务方向<select name="service"><option>具身智能与 3D</option><option>视觉与多模态</option><option>大模型训练与评测</option><option>语言、方言与语音</option><option>其他数据服务</option></select></label>
+    <div class="form-pair"><label>预计数据量<input name="volume" maxlength="80" placeholder="例如 2 万帧"></label><label>期望交付时间<input name="delivery" maxlength="80" placeholder="例如 4 周内"></label></div>
+    <label>任务说明<textarea name="description" rows="3" maxlength="800" placeholder="描述数据来源、希望交付的格式或验收要求"></textarea></label>
+    <div class="form-actions"><button type="submit" class="action dark-action">用邮箱发送</button><button type="button" class="action light-action" id="brief-copy">复制需求</button></div>
+    <p role="status" class="brief-status" id="brief-status"></p>
+    <textarea id="manual-copy" rows="5" aria-label="可手动复制的需求内容" readonly hidden></textarea>
+  </form>
+</dialog>
+</body></html>
